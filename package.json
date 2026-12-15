@@ -1,0 +1,27 @@
+{
+  "name": "kraeplin-sim",
+  "version": "1.0.0",
+  "description": "Aplikasi web **Kraepelin & Pauli Simulator** dirancang secara khusus untuk persiapan dan latihan intensif ujian psikotes seleksi penerimaan kerja perusahaan (BUMN, Perbankan, Swasta Nasional/Multinasional, serta CPNS/Kedinasan). Aplikasi ini memberikan simulasi realistis pengerjaan **Tes Kraepelin** dan **Tes Pauli** (biasa dikenal dengan *Tes Koran*) sesuai standar asesmen psikologi kerja profesional.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "http-server .",
+    "dev": "vite --host 0.0.0.0"
+  },
+  "types": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FbritamaRK/Kraeplin-Simulator.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/FbritamaRK/Kraeplin-Simulator/issues"
+  },
+  "homepage": "https://github.com/FbritamaRK/Kraeplin-Simulator#readme",
+  "devDependencies": {
+    "vite": "^8.4.3"
+  }
+}
